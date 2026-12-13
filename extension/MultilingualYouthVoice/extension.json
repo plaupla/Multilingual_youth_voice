@@ -1,0 +1,122 @@
+{
+	"name": "MultilingualYouthVoice",
+	"version": "0.1.0",
+	"author": [
+		"Ulfa Octaviani"
+	],
+	"url": "https://github.com/<your-username>/multilingual-youth-voice",
+	"descriptionmsg": "youthvoice-desc",
+	"license-name": "GPL-2.0-or-later",
+	"type": "other",
+	"requires": {
+		"MediaWiki": ">= 1.39.0"
+	},
+	"callback": "MediaWiki\\Extension\\MultilingualYouthVoice\\Compat::register",
+	"AutoloadNamespaces": {
+		"MediaWiki\\Extension\\MultilingualYouthVoice\\": "includes/"
+	},
+	"MessagesDirs": {
+		"MultilingualYouthVoice": [
+			"i18n"
+		]
+	},
+	"APIModules": {
+		"youthvoice-draft": {
+			"class": "MediaWiki\\Extension\\MultilingualYouthVoice\\ApiDraft",
+			"services": [
+				"HttpRequestFactory",
+				"MainConfig"
+			]
+		}
+	},
+	"HookHandlers": {
+		"main": {
+			"class": "MediaWiki\\Extension\\MultilingualYouthVoice\\Hooks"
+		}
+	},
+	"Hooks": {
+		"BeforePageDisplay": "main"
+	},
+	"ResourceModules": {
+		"ext.youthVoice": {
+			"localBasePath": "modules",
+			"remoteExtPath": "MultilingualYouthVoice/modules",
+			"packageFiles": [
+				"ext.youthVoice.js"
+			],
+			"styles": [
+				"ext.youthVoice.css"
+			],
+			"messages": [
+				"youthvoice-panel-title",
+				"youthvoice-panel-intro",
+				"youthvoice-variety-label",
+				"youthvoice-variety-banyumasan",
+				"youthvoice-variety-ngoko",
+				"youthvoice-variety-krama",
+				"youthvoice-variety-other",
+				"youthvoice-draft-button",
+				"youthvoice-drafting",
+				"youthvoice-drafted",
+				"youthvoice-overwrite",
+				"youthvoice-error",
+				"youthvoice-need-text",
+				"youthvoice-flags-intro",
+				"youthvoice-flag-use",
+				"youthvoice-check-id",
+				"youthvoice-check-en",
+				"youthvoice-need-check",
+				"youthvoice-privacy-note"
+			],
+			"dependencies": [
+				"mediawiki.api"
+			]
+		},
+		"ext.youthVoice.badges": {
+			"localBasePath": "modules",
+			"remoteExtPath": "MultilingualYouthVoice/modules",
+			"styles": [
+				"ext.youthVoice.badges.css"
+			]
+		}
+	},
+	"RateLimits": {
+		"youthvoice-draft": {
+			"user": [
+				20,
+				3600
+			],
+			"newbie": [
+				10,
+				3600
+			]
+		}
+	},
+	"config": {
+		"MultilingualYouthVoiceEndpoint": {
+			"value": "https://api.sea-lion.ai/v1",
+			"description": "Base URL of an OpenAI-compatible chat API, without /chat/completions."
+		},
+		"MultilingualYouthVoiceApiKey": {
+			"value": "",
+			"description": "Key for the model endpoint. Kept on the server; never sent to the browser."
+		},
+		"MultilingualYouthVoiceModel": {
+			"value": "aisingapore/Qwen-SEA-LION-v4.5-27B-IT",
+			"description": "Model name sent to the endpoint."
+		},
+		"MultilingualYouthVoiceTimeout": {
+			"value": 90,
+			"description": "Seconds to wait for the model."
+		},
+		"MultilingualYouthVoiceGlossary": {
+			"value": {},
+			"description": "Optional local word => Indonesian meaning pairs added to the prompt, for example from BASAibu's dictionary."
+		},
+		"MultilingualYouthVoiceLanguageName": {
+			"value": "Javanese",
+			"description": "Name of the wiki's local language, used in the prompt."
+		}
+	},
+	"manifest_version": 2
+}

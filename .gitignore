@@ -1,0 +1,5 @@
+server/config.php
+server/data/*
+!server/data/.gitignore
+!server/data/.htaccess
+.DS_Store

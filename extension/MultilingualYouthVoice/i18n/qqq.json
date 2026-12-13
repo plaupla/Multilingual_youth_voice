@@ -1,0 +1,5 @@
+{
+	"@metadata": { "authors": [ "Ulfa Octaviani" ] },
+	"youthvoice-desc": "{{desc|name=MultilingualYouthVoice}}",
+	"youthvoice-error": "Shown when drafting fails. $1 is the error message."
+}

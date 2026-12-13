@@ -1,0 +1,35 @@
+<noinclude>
+Shows one wikithon response in three languages. Filled in by [[Form:Respons Wikithon]].
+The status lines say how each translation was made (written by the author, AI draft checked by the author, and so on).
+</noinclude><includeonly><div class="ts-entry">
+''Respons untuk / Response to:'' [[{{{question|}}}]]
+
+=== Basa Jawa ===
+'''{{{title_local|}}}'''
+
+''Panjaluk utama:'' {{{main_ask_local|}}}
+
+{{{response_local|}}}
+
+=== Bahasa Indonesia ===
+{{TS status|{{{status_id|}}}|{{{draft_model|}}}}}
+
+'''{{{title_id|}}}'''
+
+''Permintaan utama:'' {{{main_ask_id|}}}
+
+{{{response_id|}}}
+
+=== English ===
+{{TS status|{{{status_en|}}}|{{{draft_model|}}}}}
+
+'''{{{title_en|}}}'''
+
+''Main ask:'' {{{main_ask_en|}}}
+
+{{{response_en|}}}
+
+----
+''Topik / Topics:'' {{{topic|}}}
+</div>
+[[Category:Respons Wikithon]]</includeonly>

@@ -1,0 +1,9 @@
+<noinclude>
+Status line for a translation in [[Template:Respons Wikithon]]. Parameter 1: author, checked, edited or unchecked. Parameter 2: the model that made the draft.
+</noinclude><includeonly>{{#switch:{{{1|}}}
+|author=<span class="ts-badge ts-badge-author">✍ Ditulis sendiri oleh penulis · Written by the author</span>
+|checked=<span class="ts-badge ts-badge-checked">✓ Draf AI, sudah diperiksa penulis · AI draft, checked by the author</span>{{#if:{{{2|}}}|<small> ({{{2}}})</small>}}
+|edited=<span class="ts-badge ts-badge-edited">✎ Draf AI, diperbaiki penulis · AI draft, corrected by the author</span>{{#if:{{{2|}}}|<small> ({{{2}}})</small>}}
+|unchecked=<span class="ts-badge ts-badge-unchecked">⚠ Draf AI, belum diperiksa penulis · AI draft, not checked by the author</span>{{#if:{{{2|}}}|<small> ({{{2}}})</small>}}
+|#default=
+}}</includeonly>

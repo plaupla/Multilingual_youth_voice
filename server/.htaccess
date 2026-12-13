@@ -1,0 +1,3 @@
+<FilesMatch "^(config|config\.example|lib|router)\.php$">
+  Require all denied
+</FilesMatch>

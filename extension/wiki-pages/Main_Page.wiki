@@ -1,0 +1,8 @@
+'''Multilingual Youth Voice test wiki.''' A local copy of how a BASAibu Java wiki question works, with the Multilingual Youth Voice drafting panel.
+
+* Question: [[Wikithon:Anak Banyumas tetap sekolah]] (the real BASAibu Java question about school drop-out in Banyumas)
+* Entry form: [[Form:Respons Wikithon]]
+* Entry template: [[Template:Respons Wikithon]]
+* All responses: [[:Category:Respons Wikithon]]
+
+To try it: log in, open the question, press '''Respond!''', write in Javanese, then press '''Draft Indonesian and English'''.

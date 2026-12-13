@@ -1,0 +1,19 @@
+== English ==
+Many children in Banyumas drop out of school for various reasons. In your opinion, what steps can we take to keep the children of Banyumas motivated and enable them to continue their education?
+
+== Bahasa Indonesia ==
+''(Terjemahan kerja, perlu diperiksa / working translation, to be checked)''
+
+Banyak anak di Banyumas putus sekolah karena berbagai alasan. Menurutmu, langkah apa yang bisa kita ambil agar anak-anak Banyumas tetap termotivasi dan bisa melanjutkan pendidikan mereka?
+
+== Basa Banyumasan ==
+''(Terjemahan kerja, perlu dicek penutur asli / working translation, to be checked by a native speaker)''
+
+Akeh bocah nang Banyumas sing mandeg sekolah merga macem-macem alesan. Miturutmu, langkah apa sing bisa ditindakna ben bocah-bocah Banyumas tetep semangat lan bisa nerusna sekolahe?
+
+{{#formlink:form=Respons Wikithon|link text=Respond! / Tulis responsmu|link type=button|query string=Respons Wikithon[question]={{FULLPAGENAME}}}}
+
+== Responses ==
+See [[Special:WhatLinksHere/{{FULLPAGENAME}}|all responses to this question]] or [[:Category:Respons Wikithon]].
+
+[[Category:Wikithon]]

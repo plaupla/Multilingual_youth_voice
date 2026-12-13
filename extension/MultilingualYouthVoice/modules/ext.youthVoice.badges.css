@@ -1,0 +1,11 @@
+.ts-badge {
+	display: inline-block;
+	font-size: 0.85em;
+	padding: 0.1em 0.5em;
+	border-radius: 2px;
+	border: 1px solid #c8ccd1;
+	background: #f8f9fa;
+}
+.ts-badge-checked { border-color: #14866d; background: #d5fdf4; }
+.ts-badge-edited { border-color: #36c; background: #eaf3ff; }
+.ts-badge-unchecked { border-color: #ac6600; background: #fef6e7; }

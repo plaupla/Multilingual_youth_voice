@@ -1,0 +1,30 @@
+.ts-panel {
+	border: 1px solid #a2a9b1;
+	border-left: 4px solid #36c;
+	background: #f8f9fa;
+	padding: 0.75em 1em;
+	margin: 1em 0;
+	max-width: 48em;
+}
+.ts-panel h3 { margin-top: 0; }
+.ts-panel select { max-width: 100%; }
+.ts-panel .ts-draft {
+	font-weight: bold;
+	padding: 0.4em 0.9em;
+	margin: 0.3em 0;
+	cursor: pointer;
+}
+.ts-status { min-height: 1.4em; }
+.ts-error { color: #b32424; font-weight: bold; }
+.ts-flag {
+	background: #fff;
+	border: 1px solid #c8ccd1;
+	padding: 0.4em 0.7em;
+	margin: 0.4em 0;
+}
+.ts-flag ul { margin: 0.3em 0 0 1.2em; }
+.ts-flag li { margin: 0.2em 0; }
+.ts-flag li.ts-chosen > span { font-weight: bold; }
+.ts-flag li.ts-chosen > span::before { content: '✓ '; color: #14866d; }
+.ts-checks label { display: block; margin: 0.4em 0; }
+.ts-privacy { font-size: 0.85em; color: #54595d; }

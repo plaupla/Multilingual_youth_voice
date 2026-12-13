@@ -1,0 +1,46 @@
+<noinclude>
+Form for answering a wikithon question. Open it from the "Respond" button on a question page, so the question is filled in.
+</noinclude><includeonly>
+{{{info|page name=Respons Wikithon <unique number;start=1>|create title=Tulis responsmu|edit title=Ubah responsmu}}}
+{{{for template|Respons Wikithon}}}
+{{{field|question|hidden}}}
+{{{field|status_id|hidden}}}
+{{{field|status_en|hidden}}}
+{{{field|draft_model|hidden}}}
+=== 1. Basa Jawa (tulis nganggo basamu dhewek) ===
+'''Judul'''<br/>
+{{{field|title_local|input type=text|size=60}}}
+
+'''Panjaluk utama (siji ukara)'''<br/>
+{{{field|main_ask_local|input type=text|size=80}}}
+
+'''Respons lengkap'''<br/>
+{{{field|response_local|input type=textarea|rows=8|cols=80|mandatory}}}
+<div id="multilingual-youth-voice-panel"></div>
+
+=== 2. Bahasa Indonesia ===
+'''Judul'''<br/>
+{{{field|title_id|input type=text|size=60}}}
+
+'''Permintaan utama'''<br/>
+{{{field|main_ask_id|input type=text|size=80}}}
+
+'''Respons lengkap'''<br/>
+{{{field|response_id|input type=textarea|rows=8|cols=80}}}
+
+=== 3. English ===
+'''Title'''<br/>
+{{{field|title_en|input type=text|size=60}}}
+
+'''Main ask'''<br/>
+{{{field|main_ask_en|input type=text|size=80}}}
+
+'''Full response'''<br/>
+{{{field|response_en|input type=textarea|rows=8|cols=80}}}
+
+=== Topik / Topics ===
+{{{field|topic|input type=checkboxes|values=Transportasi ke sekolah,Biaya sekolah,Keluarga dan pekerjaan,Motivasi dan mentor,Lainnya|list|delimiter=,}}}
+{{{end template}}}
+
+{{{standard input|save}}} {{{standard input|cancel}}}
+</includeonly>

@@ -1,0 +1,186 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" version="0.11" xml:lang="en">
+  <page>
+    <title>Template:Respons Wikithon</title>
+    <revision>
+      <timestamp>2026-12-13T08:07:41Z</timestamp>
+      <contributor><username>Multilingual Youth Voice setup</username></contributor>
+      <comment>Multilingual Youth Voice test pages</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">&lt;noinclude&gt;
+Shows one wikithon response in three languages. Filled in by [[Form:Respons Wikithon]].
+The status lines say how each translation was made (written by the author, AI draft checked by the author, and so on).
+&lt;/noinclude&gt;&lt;includeonly&gt;&lt;div class="ts-entry"&gt;
+''Respons untuk / Response to:'' [[{{{question|}}}]]
+
+=== Basa Jawa ===
+'''{{{title_local|}}}'''
+
+''Panjaluk utama:'' {{{main_ask_local|}}}
+
+{{{response_local|}}}
+
+=== Bahasa Indonesia ===
+{{TS status|{{{status_id|}}}|{{{draft_model|}}}}}
+
+'''{{{title_id|}}}'''
+
+''Permintaan utama:'' {{{main_ask_id|}}}
+
+{{{response_id|}}}
+
+=== English ===
+{{TS status|{{{status_en|}}}|{{{draft_model|}}}}}
+
+'''{{{title_en|}}}'''
+
+''Main ask:'' {{{main_ask_en|}}}
+
+{{{response_en|}}}
+
+----
+''Topik / Topics:'' {{{topic|}}}
+&lt;/div&gt;
+[[Category:Respons Wikithon]]&lt;/includeonly&gt;
+</text>
+    </revision>
+  </page>
+  <page>
+    <title>Template:TS status</title>
+    <revision>
+      <timestamp>2026-12-13T08:07:41Z</timestamp>
+      <contributor><username>Multilingual Youth Voice setup</username></contributor>
+      <comment>Multilingual Youth Voice test pages</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">&lt;noinclude&gt;
+Status line for a translation in [[Template:Respons Wikithon]]. Parameter 1: author, checked, edited or unchecked. Parameter 2: the model that made the draft.
+&lt;/noinclude&gt;&lt;includeonly&gt;{{#switch:{{{1|}}}
+|author=&lt;span class="ts-badge ts-badge-author"&gt;✍ Ditulis sendiri oleh penulis · Written by the author&lt;/span&gt;
+|checked=&lt;span class="ts-badge ts-badge-checked"&gt;✓ Draf AI, sudah diperiksa penulis · AI draft, checked by the author&lt;/span&gt;{{#if:{{{2|}}}|&lt;small&gt; ({{{2}}})&lt;/small&gt;}}
+|edited=&lt;span class="ts-badge ts-badge-edited"&gt;✎ Draf AI, diperbaiki penulis · AI draft, corrected by the author&lt;/span&gt;{{#if:{{{2|}}}|&lt;small&gt; ({{{2}}})&lt;/small&gt;}}
+|unchecked=&lt;span class="ts-badge ts-badge-unchecked"&gt;⚠ Draf AI, belum diperiksa penulis · AI draft, not checked by the author&lt;/span&gt;{{#if:{{{2|}}}|&lt;small&gt; ({{{2}}})&lt;/small&gt;}}
+|#default=
+}}&lt;/includeonly&gt;
+</text>
+    </revision>
+  </page>
+  <page>
+    <title>Form:Respons Wikithon</title>
+    <revision>
+      <timestamp>2026-12-13T08:07:41Z</timestamp>
+      <contributor><username>Multilingual Youth Voice setup</username></contributor>
+      <comment>Multilingual Youth Voice test pages</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">&lt;noinclude&gt;
+Form for answering a wikithon question. Open it from the "Respond" button on a question page, so the question is filled in.
+&lt;/noinclude&gt;&lt;includeonly&gt;
+{{{info|page name=Respons Wikithon &lt;unique number;start=1&gt;|create title=Tulis responsmu|edit title=Ubah responsmu}}}
+{{{for template|Respons Wikithon}}}
+{{{field|question|hidden}}}
+{{{field|status_id|hidden}}}
+{{{field|status_en|hidden}}}
+{{{field|draft_model|hidden}}}
+=== 1. Basa Jawa (tulis nganggo basamu dhewek) ===
+'''Judul'''&lt;br/&gt;
+{{{field|title_local|input type=text|size=60}}}
+
+'''Panjaluk utama (siji ukara)'''&lt;br/&gt;
+{{{field|main_ask_local|input type=text|size=80}}}
+
+'''Respons lengkap'''&lt;br/&gt;
+{{{field|response_local|input type=textarea|rows=8|cols=80|mandatory}}}
+&lt;div id="multilingual-youth-voice-panel"&gt;&lt;/div&gt;
+
+=== 2. Bahasa Indonesia ===
+'''Judul'''&lt;br/&gt;
+{{{field|title_id|input type=text|size=60}}}
+
+'''Permintaan utama'''&lt;br/&gt;
+{{{field|main_ask_id|input type=text|size=80}}}
+
+'''Respons lengkap'''&lt;br/&gt;
+{{{field|response_id|input type=textarea|rows=8|cols=80}}}
+
+=== 3. English ===
+'''Title'''&lt;br/&gt;
+{{{field|title_en|input type=text|size=60}}}
+
+'''Main ask'''&lt;br/&gt;
+{{{field|main_ask_en|input type=text|size=80}}}
+
+'''Full response'''&lt;br/&gt;
+{{{field|response_en|input type=textarea|rows=8|cols=80}}}
+
+=== Topik / Topics ===
+{{{field|topic|input type=checkboxes|values=Transportasi ke sekolah,Biaya sekolah,Keluarga dan pekerjaan,Motivasi dan mentor,Lainnya|list|delimiter=,}}}
+{{{end template}}}
+
+{{{standard input|save}}} {{{standard input|cancel}}}
+&lt;/includeonly&gt;
+</text>
+    </revision>
+  </page>
+  <page>
+    <title>Wikithon:Anak Banyumas tetap sekolah</title>
+    <revision>
+      <timestamp>2026-12-13T08:07:41Z</timestamp>
+      <contributor><username>Multilingual Youth Voice setup</username></contributor>
+      <comment>Multilingual Youth Voice test pages</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">== English ==
+Many children in Banyumas drop out of school for various reasons. In your opinion, what steps can we take to keep the children of Banyumas motivated and enable them to continue their education?
+
+== Bahasa Indonesia ==
+''(Terjemahan kerja, perlu diperiksa / working translation, to be checked)''
+
+Banyak anak di Banyumas putus sekolah karena berbagai alasan. Menurutmu, langkah apa yang bisa kita ambil agar anak-anak Banyumas tetap termotivasi dan bisa melanjutkan pendidikan mereka?
+
+== Basa Banyumasan ==
+''(Terjemahan kerja, perlu dicek penutur asli / working translation, to be checked by a native speaker)''
+
+Akeh bocah nang Banyumas sing mandeg sekolah merga macem-macem alesan. Miturutmu, langkah apa sing bisa ditindakna ben bocah-bocah Banyumas tetep semangat lan bisa nerusna sekolahe?
+
+{{#formlink:form=Respons Wikithon|link text=Respond! / Tulis responsmu|link type=button|query string=Respons Wikithon[question]={{FULLPAGENAME}}}}
+
+== Responses ==
+See [[Special:WhatLinksHere/{{FULLPAGENAME}}|all responses to this question]] or [[:Category:Respons Wikithon]].
+
+[[Category:Wikithon]]
+</text>
+    </revision>
+  </page>
+  <page>
+    <title>Category:Respons Wikithon</title>
+    <revision>
+      <timestamp>2026-12-13T08:07:41Z</timestamp>
+      <contributor><username>Multilingual Youth Voice setup</username></contributor>
+      <comment>Multilingual Youth Voice test pages</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">Responses to wikithon questions, written with [[Form:Respons Wikithon]].
+</text>
+    </revision>
+  </page>
+  <page>
+    <title>Main Page</title>
+    <revision>
+      <timestamp>2026-12-13T08:07:41Z</timestamp>
+      <contributor><username>Multilingual Youth Voice setup</username></contributor>
+      <comment>Multilingual Youth Voice test pages</comment>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text xml:space="preserve">'''Multilingual Youth Voice test wiki.''' A local copy of how a BASAibu Java wiki question works, with the Multilingual Youth Voice drafting panel.
+
+* Question: [[Wikithon:Anak Banyumas tetap sekolah]] (the real BASAibu Java question about school drop-out in Banyumas)
+* Entry form: [[Form:Respons Wikithon]]
+* Entry template: [[Template:Respons Wikithon]]
+* All responses: [[:Category:Respons Wikithon]]
+
+To try it: log in, open the question, press '''Respond!''', write in Javanese, then press '''Draft Indonesian and English'''.
+</text>
+    </revision>
+  </page>
+</mediawiki>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multilingual Youth Voice (prototype)</title>
+<meta name="claude:search" content="A clickable prototype of a writing helper for a three-language wiki response form, with an interface in one language at a time (Javanese by default). A young person writes their answer once in Javanese or Indonesian, then chooses to have the Indonesian and English drafted for them to check or to write them themselves, picks topics and the version judges read first, and saves. A judge view shows the chosen version beside the original, with topic counts.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">MY</span>
+    <div>
+      <strong>Multilingual Youth Voice</strong>
+      <span class="sub" id="sub"></span>
+    </div>
+  </div>
+  <nav aria-label="Main" id="nav"></nav>
+  <div id="uilang" class="uilang" role="group" aria-label="Language / Basa / Bahasa"></div>
+</header>
+<div class="banner" role="note">
+  <span id="banner-text"></span>
+  <span id="demo-ex" class="demo-ex"></span>
+  <button type="button" id="reset" class="linkbtn"></button>
+</div>
+<main id="main" tabindex="-1"></main>
+<div id="live" class="sr-only" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
