@@ -4,7 +4,7 @@
 
 Multilingual Youth Voice is a prototype for youth policy wikithons run in Indonesian local languages, designed around BASAibu's regional wikis.
 
-Live demo: `https://<your-username>.github.io/multilingual-youth-voice/`
+Live demo: `https://plaupla.github.io/multilingual-youth-voice/`
 
 <img src="docs/screenshots/0-start.png" alt="The writing page in Javanese, with the question and step 1" width="300">
 
