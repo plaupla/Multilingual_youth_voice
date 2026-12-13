@@ -133,6 +133,3 @@ The judge first ticks the languages they read. Labels and translations then foll
 - Is the dialect grid useful, or uncomfortable (does it feel like ranking languages)?
 - Would writers be happy for their confirmed word meanings to go into a public glossary?
 
-## About the working name
-
-Earlier names were Tulis Sekali ("write once") and, briefly, "Multi-language Policy Competition". The second described BASAibu's event rather than the tool, and sat close to the already-submitted "Local Language Policy Commons". **Multilingual Youth Voice** is the name used for the project and the repository. It may still change after co-design with young writers.
